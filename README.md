@@ -25,6 +25,7 @@ To uninstall, use **Settings → Apps → Installed apps → Fetchwave**. Your d
 - **Reliable**: retries automatically after network errors, and works even with servers that only allow one connection.
 - **Queue**: set how many files download at once, reorder by dragging, set speed limits for everything or for each file.
 - **Browser extension**: Chrome, Edge, Brave, Vivaldi and Firefox hand their downloads to Fetchwave, including ones that need you to be logged in. A *Download file info* window lets you rename the file and choose where to save it first. You can also right-click a link → *Download with Fetchwave*.
+- **Video grabber**: hover a video that plays a plain file (mp4, webm, mp3…) and click *Download with Fetchwave*, or pick it from the extension's *Media on this page* list. It doesn't work on YouTube or other protected/streamed video.
 - **Clipboard**: copy a download link and Fetchwave offers to grab it.
 - **Tidy**: files are sorted into Video, Music, Documents, Compressed, Programs and Images folders.
 - **Stays out of the way**: runs in the tray with live speed, and notifies you when downloads finish. Dark and light themes.
